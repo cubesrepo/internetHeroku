@@ -23,7 +23,7 @@ pipeline{
         stage('Test'){
             steps{
                 sh '''
-                    source ${VENV_DIR}/activate
+                    source ${VENV_DIR}/bin/activate
                     pytest -s --alluredir=reports/allure-results
                 '''
             }

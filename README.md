@@ -1,4 +1,4 @@
-**Hello**🖐 **Automated Testing for The Internet Website with Playwright, Pytest, POM, Allure Reports, and Jenkins Pipeline**
+**Hello**🖐 **Automated Testing for The Internet Heroku Website with Playwright, Pytest, POM, Allure Reports, and Jenkins Pipeline**
 
 This project automates testing of The Internet Herokuapp application, covering a wide range of UI interactions and web features. It is built to validate both standard workflows and edge-case scenarios.
 
